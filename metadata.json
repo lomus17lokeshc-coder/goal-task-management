@@ -1,0 +1,6 @@
+{
+  "name": "GoalFlow",
+  "description": "AI Goal & Task Management System with Real-Time Chat",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
